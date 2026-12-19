@@ -1,28 +1,17 @@
-cd ~/portfolio/sql &&
-git init &&
-git add . &&
-git status --short
-
-
-git commit -m "Практические работы с MySQL и MongoDB" &&
-git remote add origin git@github.com:TatyanaVK/sql.git &&
-git push -u origin main
-
-
 # Работа с базами данных
 
 Практические работы с реляционными и нереляционными
 базами данных в рамках курса тестирования ПО.
 
-## Содержание
+## Содержание репозитория
 
 | Файл | Описание |
 |---|---|
-| Работа с SELECT в MySQL.xlsx | Выборка, фильтрация, сортировка и группировка данных |
-| JOIN в MySQL.xlsx | Объединение таблиц и получение связанных данных |
-| Работа с MongoDB.xlsx | Практическая работа с нереляционной базой данных |
+| [MySQL — SELECT](mysql-select.xlsx) | Выборка, фильтрация, сортировка и группировка данных |
+| [MySQL — JOIN](mysql-join.xlsx) | Объединение таблиц и получение связанных данных |
+| [MongoDB](mongodb-practice.xlsx) | Практическая работа с нереляционной базой данных |
 
-## Навыки
+## Отработанные навыки
 
 - SELECT, WHERE, ORDER BY
 - GROUP BY, HAVING
@@ -36,3 +25,7 @@ git push -u origin main
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" title="MySQL" width="50" height="50"/> MySQL
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" title="MongoDB" width="50" height="50"/> MongoDB
+
+## Результат
+
+Выполнены 3 практические работы по работе с базами данных.
